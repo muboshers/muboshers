@@ -1,34 +1,103 @@
-<h1 align="center">Hi 👋, I'm Mubosher Muydinov</h1>
-<h3 align="center">A passionate Full-Stack developer from Uzbekistan</h3>
+#   Mubosher Muydinov
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=muboshers&label=Profile%20views&color=0e75b6&style=flat" alt="muboshers" /> </p>
+##   Contact
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=muboshers" alt="muboshers" /></a> </p>
+-     **Phone:** +998906947177
+-     **Email:** muydinovmubosher@yandex.ru
+-     **LinkedIn:** [www.linkedin.com/in/mubosher-muydinov-5885ab240](www.linkedin.com/in/mubosher-muydinov-5885ab240)
 
-<p align="left"> <a href="https://twitter.com/@muydin1mubosher" target="blank"><img src="https://img.shields.io/twitter/follow/@muydin1mubosher?logo=twitter&style=for-the-badge" alt="@muydin1mubosher" /></a> </p>
+##   Summary
 
-- 🔭 I’m currently working on [Quran App](https://quran-app-2561b.web.app/)
+Experienced in building and maintaining web applications with a focus on performance, scalability, and user experience. Skilled in front-end and back-end development.
 
-- 💬 Ask me about **React,Vue,Angular,HTML,CSS,Javascript or Nodejs, ExpressJs, NestJs**
+##   Skills
 
-- 📫 How to reach me **muydinovmubosher@yandex.ru**
+###   Front-End Development
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1E7EsgSAOq7VDFvYxPIZ5z9Ktjn5os06A/view?usp=share_link](https://drive.google.com/file/d/1E7EsgSAOq7VDFvYxPIZ5z9Ktjn5os06A/view?usp=share_link)
+-     React
+-     Redux
+-     Next.js (SSR, SSG)
+-     MUI (Material UI)
+-     Tailwind CSS
+-     UI/UX Collaboration (Figma to code)
 
-- ⚡ Fun fact **Developer's will be lazy 😀**
+###   Back-End Development
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/@muydin1mubosher" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="@muydin1mubosher" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/mubosher-muydinov-5885ab240" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mubosher-muydinov-5885ab240" height="30" width="40" /></a>
-<a href="https://fb.com/mubosher.muyfinov" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="mubosher.muyfinov" height="30" width="40" /></a>
-</p>
+-     Node.js
+-     Express.js
+-     MongoDB
+-     RESTful APIs
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.cypress.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/6e46ec1fc23b60c8fd0d2f2ff46db82e16dbd75f/icons/cypress.svg" alt="cypress" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://nuxtjs.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/nuxtjs/nuxtjs-icon.svg" alt="nuxtjs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> <a href="https://vuetifyjs.com/en/" target="_blank" rel="noreferrer"> <img src="https://bestofjs.org/logos/vuetify.svg" alt="vuetify" width="40" height="40"/> </a> </p>
+###   Other
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=muboshers&show_icons=true&locale=en&layout=compact" alt="muboshers" /></p>
+-     Micro Frontends
+-     Realtime Communication
+-     Performance Optimization (Front-end & Back-end)
+-     Collaborative Development (Agile, Code Reviews)
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=muboshers&show_icons=true&locale=en" alt="muboshers" /></p>
+##   Experience
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=muboshers&" alt="muboshers" /></p>
+###   Software Engineer @ Adtech\_uz
+
+*    November 2023 - Present (1 year 6 months)
+*    Tashkent Region, Uzbekistan
+*    **Front-End Development:** Led front-end development, implementing responsive and intuitive user interfaces using React and Tailwind CSS.
+*    **Cross-Browser Compatibility:** Ensured cross-browser compatibility and a seamless user experience across various devices. 
+*    **React & Redux:** Developed dynamic components and features using React, leveraging Redux for efficient state management, enabling scalable and maintainable code.
+*    **Next.js Integration:** Utilized Next.js to enhance the LMS with server-side rendering (SSR) and static site generation (SSG), improving performance and SEO.
+*    **UI/UX Optimization:** Worked closely with designers to translate Figma designs into high-quality code, ensuring that the final product aligned with the intended user experience and visual aesthetics.
+*    **Tailwind CSS:** Employed Tailwind CSS for rapid UI development, creating reusable and responsive design components that adhered to the best practices of modern web design.
+*    **Collaborative Development:** Participated in code reviews, team meetings, and agile development processes, contributing to a collaborative environment that emphasized continuous improvement and knowledge sharing
+
+###   Full Stack Developer
+
+*    September 2024 - November 2024 (3 months)
+*    [https://zilol-mebel.uz](https://zilol-mebel.uz)
+*    **E-commerce Development:** Created an e-commerce platform with real-time communication features.
+*    **Back-End Development:** Developed the backend using Express.js and MongoDB for the database.
+*    **Admin Dashboard:** Designed and implemented the admin dashboard using React and MUI (Material UI) best practices.
+*    **Order Reporting:** Implemented order reporting functionalities within the admin dashboard.
+
+###   Frontend de @ FINNET TECHNOLOGIES
+
+*    August 2023 - July 2024 (1 year)
+*    Implemented updates on the financial IT company website and developed an admin dashboard.
+*    Collaborated with the team to ensure seamless functionality and user experience on the website.
+*    Utilized front-end development skills to enhance the overall design and functionality of the platform. [cite: 20]
+
+###   Frontend Developer @ Elbop uz
+
+*    February 2023 - June 2023 (5 months)
+*    **Dashboard Development:** Created a dashboard application for three different user roles.
+*    **Front-End Development:** Utilized Next.js, React, and MUI (Material UI) best practices in front-end development.
+*    **PBX Integration:** Integrated the dashboard with a PBX service.
+*    **Micro Frontend Integration:** Implemented micro frontend architecture with an e-commerce application.
+
+###   Frontend Developer @ Cartouch ai
+
+*    March 2023 - January 2024 (11 months)
+*    Created user interfaces and optimized web applications using clean code architecture. 
+*    Worked on a landing page project, gaining knowledge of AI models and their functionalities. 
+*    Contributed to the project's success while working remotely. 
+###   Frontend Developer @ Sitelabs
+
+*    September 2022 - March 2023 (7 months)
+*    Namangan Region, Uzbekistan
+*    Developed frontend solutions for LMS, Finance, and CRM/ERP projects.
+*    Implemented user-friendly interfaces to enhance user experience and streamline workflows. 
+*    Collaborated with cross-functional teams to ensure seamless integration of frontend designs with backend systems. 
+
+###   Front-End Developer
+
+*    June 2022 - September 2022 (4 months)
+*    Namangan Region, Uzbekistan
+*    Developed frontend integration for backend server using React, Node.js, Angular, and Vue. 
+*    Collaborated with backend developers to ensure seamless communication between frontend and backend systems. [cite: 28]
+*    Implemented responsive design principles to create user-friendly interfaces. 
+*    Enhanced user experience through efficient code optimization techniques. 
+
+
+
+###   FreeCodeCamp
+
+*    Javascript Data Structure, Mathematics and Computer Science (September 2022 - January 2023) 
