@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Mubosher Muydinov
 
-**Frontend Engineer | Full-Stack Developer | React & Next.js Enthusiast**  
+**Software Engineer**  
 📍 Namangan Region, Uzbekistan  
 📧 [muydinovmubosher@yandex.ru](mailto:muydinovmubosher@yandex.ru)  
 🔗 [LinkedIn](https://www.linkedin.com/in/mubosher-muydinov-5885ab240)
