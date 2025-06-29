@@ -1,103 +1,94 @@
-#   Mubosher Muydinov
+# 👋 Hi, I'm Mubosher Muydinov
 
-##   Contact
+**Frontend Engineer | Full-Stack Developer | React & Next.js Enthusiast**  
+📍 Namangan Region, Uzbekistan  
+📧 [muydinovmubosher@yandex.ru](mailto:muydinovmubosher@yandex.ru)  
+🔗 [LinkedIn](https://www.linkedin.com/in/mubosher-muydinov-5885ab240)
 
--     **Phone:** +998906947177
--     **Email:** muydinovmubosher@yandex.ru
--     **LinkedIn:** [www.linkedin.com/in/mubosher-muydinov-5885ab240](www.linkedin.com/in/mubosher-muydinov-5885ab240)
+---
 
-##   Summary
+## 🚀 About Me
 
-Experienced in building and maintaining web applications with a focus on performance, scalability, and user experience. Skilled in front-end and back-end development.
+I’m a results-driven Software Engineer with hands-on experience building high-traffic, scalable web applications. My core expertise lies in **React**, **Next.js**, **Tailwind CSS**, and **Node.js**, complemented by backend experience in **Java Spring Boot** and Python-based OCR systems. I bring full-stack capabilities, product-focused thinking, and an eye for performance and UI/UX quality.
 
-##   Skills
+---
 
-###   Front-End Development
+## 🛠️ Tech Stack
 
--     React
--     Redux
--     Next.js (SSR, SSG)
--     MUI (Material UI)
--     Tailwind CSS
--     UI/UX Collaboration (Figma to code)
+- **Languages:** JavaScript (ES6+), TypeScript, Java, Python, HTML, CSS
+- **Frontend:** React, Next.js, Redux, Tailwind CSS, Vue, Angular
+- **Backend:** Node.js, Express, MongoDB, Java Spring Boot
+- **Dev Tools & Platforms:** Git, Vercel, Postman, VS Code, Zoom, Jitsi Meet
+- **Other Skills:** OCR with Apache Tika, Figma to Code, RESTful APIs
+- **Practices:** Agile/Scrum, Code Review, Clean Architecture, SEO Optimization
 
-###   Back-End Development
+---
 
--     Node.js
--     Express.js
--     MongoDB
--     RESTful APIs
+## 💼 Work Experience
 
-###   Other
+### 📍 Adtech_uz — *Software Engineer*  
+**Nov 2023 – Present | Tashkent Region, Uzbekistan**
 
--     Micro Frontends
--     Realtime Communication
--     Performance Optimization (Front-end & Back-end)
--     Collaborative Development (Agile, Code Reviews)
+- Led front-end development using **React**, **Next.js**, and **Tailwind CSS**, delivering fast, responsive, and SEO-optimized user interfaces.
+- Integrated **Next.js** features like SSR and SSG for enhanced performance and discoverability.
+- Customized and integrated **Jitsi Meet** and **Zoom** for seamless video conferencing solutions.
+- Built OCR capabilities using **Python Apache Tika**, enabling document text extraction automation.
+- Contributed to backend development with **Java Spring Boot**, focusing on scalable REST APIs and microservice integration.
+- Translated **Figma** designs into production-ready, pixel-perfect interfaces.
+- Worked in agile teams, participating in daily standups, code reviews, and sprint planning.
 
-##   Experience
+---
 
-###   Software Engineer @ Adtech\_uz
+### 📍 FINNET TECHNOLOGIES — *Frontend Developer*  
+**Aug 2023 – Jul 2024**
 
-*    November 2023 - Present (1 year 6 months)
-*    Tashkent Region, Uzbekistan
-*    **Front-End Development:** Led front-end development, implementing responsive and intuitive user interfaces using React and Tailwind CSS.
-*    **Cross-Browser Compatibility:** Ensured cross-browser compatibility and a seamless user experience across various devices. 
-*    **React & Redux:** Developed dynamic components and features using React, leveraging Redux for efficient state management, enabling scalable and maintainable code.
-*    **Next.js Integration:** Utilized Next.js to enhance the LMS with server-side rendering (SSR) and static site generation (SSG), improving performance and SEO.
-*    **UI/UX Optimization:** Worked closely with designers to translate Figma designs into high-quality code, ensuring that the final product aligned with the intended user experience and visual aesthetics.
-*    **Tailwind CSS:** Employed Tailwind CSS for rapid UI development, creating reusable and responsive design components that adhered to the best practices of modern web design.
-*    **Collaborative Development:** Participated in code reviews, team meetings, and agile development processes, contributing to a collaborative environment that emphasized continuous improvement and knowledge sharing
+- Implemented updates for a financial services website and built an internal admin dashboard.
+- Collaborated with design and backend teams to improve functionality and UX.
+- Gained experience with financial tools and data integrations like Crunchbase.
 
-###   Full Stack Developer
+---
 
-*    September 2024 - November 2024 (3 months)
-*    [https://zilol-mebel.uz](https://zilol-mebel.uz)
-*    **E-commerce Development:** Created an e-commerce platform with real-time communication features.
-*    **Back-End Development:** Developed the backend using Express.js and MongoDB for the database.
-*    **Admin Dashboard:** Designed and implemented the admin dashboard using React and MUI (Material UI) best practices.
-*    **Order Reporting:** Implemented order reporting functionalities within the admin dashboard.
+### 📍 Cartouch AI — *Frontend Developer*  
+**Mar 2023 – Jan 2024 (Remote)**
 
-###   Frontend de @ FINNET TECHNOLOGIES
+- Developed UI components and optimized performance using clean React code architecture.
+- Built a dynamic landing page and explored integration with AI-based models.
+- Contributed to a distributed remote team focused on emerging AI tech.
 
-*    August 2023 - July 2024 (1 year)
-*    Implemented updates on the financial IT company website and developed an admin dashboard.
-*    Collaborated with the team to ensure seamless functionality and user experience on the website.
-*    Utilized front-end development skills to enhance the overall design and functionality of the platform. [cite: 20]
+---
 
-###   Frontend Developer @ Elbop uz
+### 📍 Sitelabs — *Frontend Developer*  
+**Sep 2022 – Mar 2023 | Namangan, Uzbekistan**
 
-*    February 2023 - June 2023 (5 months)
-*    **Dashboard Development:** Created a dashboard application for three different user roles.
-*    **Front-End Development:** Utilized Next.js, React, and MUI (Material UI) best practices in front-end development.
-*    **PBX Integration:** Integrated the dashboard with a PBX service.
-*    **Micro Frontend Integration:** Implemented micro frontend architecture with an e-commerce application.
+- Developed front-end features for LMS, finance, and CRM/ERP systems.
+- Ensured UI consistency and smooth user experience across various platforms.
+- Integrated front-end components with backend systems.
 
-###   Frontend Developer @ Cartouch ai
+**Intern Frontend Developer**  
+**Jun 2022 – Sep 2022**
 
-*    March 2023 - January 2024 (11 months)
-*    Created user interfaces and optimized web applications using clean code architecture. 
-*    Worked on a landing page project, gaining knowledge of AI models and their functionalities. 
-*    Contributed to the project's success while working remotely. 
-###   Frontend Developer @ Sitelabs
+- Worked on frontend-backend integration using React, Node.js, Angular, and Vue.
+- Focused on responsive design, performance optimization, and seamless UI delivery.
 
-*    September 2022 - March 2023 (7 months)
-*    Namangan Region, Uzbekistan
-*    Developed frontend solutions for LMS, Finance, and CRM/ERP projects.
-*    Implemented user-friendly interfaces to enhance user experience and streamline workflows. 
-*    Collaborated with cross-functional teams to ensure seamless integration of frontend designs with backend systems. 
+---
 
-###   Front-End Developer
+## 🎓 Education
 
-*    June 2022 - September 2022 (4 months)
-*    Namangan Region, Uzbekistan
-*    Developed frontend integration for backend server using React, Node.js, Angular, and Vue. 
-*    Collaborated with backend developers to ensure seamless communication between frontend and backend systems. [cite: 28]
-*    Implemented responsive design principles to create user-friendly interfaces. 
-*    Enhanced user experience through efficient code optimization techniques. 
+**FreeCodeCamp**  
+*JavaScript Data Structures, Mathematics & Computer Science*  
+📅 Sep 2022 – Jan 2023
 
+---
 
+## 🌟 Highlights
 
-###   FreeCodeCamp
+- 🎯 Customized complex systems like Jitsi and Zoom for real-world applications
+- 🧠 Implemented document OCR tech with Apache Tika and Python
+- 💻 Full-stack contributor with frontend-heavy experience and backend involvement
+- 💬 Strong communicator and agile team player
 
-*    Javascript Data Structure, Mathematics and Computer Science (September 2022 - January 2023) 
+---
+
+## 📫 Let’s Connect!
+
+I'm always excited to collaborate on impactful projects or discuss technology! Feel free to reach out or connect with me on [LinkedIn](https://www.linkedin.com/in/mubosher-muydinov-5885ab240).
