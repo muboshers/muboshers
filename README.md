@@ -76,7 +76,7 @@ Stripe • Click • Payme • Uzum • Uzum Nasiya
 - 🧠 **Tuzuk AI** — Built and launched an intelligent legal RAG platform tailored to Uzbekistan’s legislative framework
 - 📈 **15k–20k Active Users** — Architected and scaled high-traffic SaaS platforms with strong reliability and performance
 - 💳 **Payments Expertise** — Delivered production-ready Stripe billing + full integration with Uzbek gateways (Payme, Click, Uzum Nasiya)
-- ☸️ **Cloud-Native** — Designed CI/CD pipelines and deployed robust systems on Kubernetes
+- ☸️ **Cloud-Native** — Designed CI/CD pipelines and deployed robust systems on docker
 - 🤝 **Engineering Excellence** — Strong focus on code quality, clean architecture, testing, and Agile collaboration
 
 ---
